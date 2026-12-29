@@ -1,0 +1,44 @@
+[
+  {
+    "id": "FAQ01",
+    "categoria": "Redes",
+    "pregunta": "¿Cómo me conecto a la red WiFi de la universidad?",
+    "respuesta": "Selecciona la red institucional e inicia sesión con tu correo y contraseña académica. Si el error persiste, olvida la red y vuelve a conectarte."
+  },
+  {
+    "id": "FAQ02",
+    "categoria": "Redes",
+    "pregunta": "¿Qué hago si no puedo enviar ni recibir correos institucionales?",
+    "respuesta": "Verifica tu almacenamiento en la nube y cierra sesión en todos los dispositivos. Si tu cuenta está bloqueada, solicita un restablecimiento en Mesa de ayuda."
+  },
+  {
+    "id": "FAQ03",
+    "categoria": "Software",
+    "pregunta": "¿Por qué no puedo ingresar al aula virtual?",
+    "respuesta": "Comprueba que tu contraseña esté vigente y prueba desde una ventana de incógnito para descartar caché dañada del navegador."
+  },
+  {
+    "id": "FAQ04",
+    "categoria": "Software",
+    "pregunta": "¿Cómo solicito la instalación de software académico?",
+    "respuesta": "Indica en el ticket el nombre del programa, la versión requerida y el laboratorio o equipo donde se necesita instalar."
+  },
+  {
+    "id": "FAQ05",
+    "categoria": "Hardware",
+    "pregunta": "¿Qué hago si la impresora del laboratorio no reconoce documentos?",
+    "respuesta": "Verifica que esté encendida, con papel y conectada a la misma red. Cancela la cola de impresión e intenta enviar el archivo nuevamente."
+  },
+  {
+    "id": "FAQ06",
+    "categoria": "Hardware",
+    "pregunta": "¿Qué reportar cuando una computadora no enciende?",
+    "respuesta": "Revisa el cable de poder y la regleta. En el ticket indica el número del laboratorio y el identificador del equipo."
+  },
+  {
+    "id": "FAQ07",
+    "categoria": "Soporte técnico",
+    "pregunta": "¿Se pueden recuperar archivos eliminados accidentalmente?",
+    "respuesta": "Revisa primero la Papelera de reciclaje y el historial de versiones en la nube. Si no aparecen, deja de guardar archivos en ese disco hasta que soporte revise el equipo."
+  }
+]

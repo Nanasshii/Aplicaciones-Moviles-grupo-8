@@ -5,6 +5,10 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../cubit/ticket_cubit.dart';
 import '../models/ticket.dart';
 
+import 'package:mesa_ayuda/services/ia/asistente_ia_gemini.dart';
+import 'package:mesa_ayuda/services/ia/asistente_ia_simulado.dart';
+import 'package:mesa_ayuda/services/ia/resultado_triaje.dart';
+
 class TicketFormScreen extends StatefulWidget {
   const TicketFormScreen({super.key});
 

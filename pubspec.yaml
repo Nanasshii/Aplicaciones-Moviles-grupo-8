@@ -93,3 +93,16 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.4
+  http: ^1.2.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/tickets.json
+    - assets/data/faqs.json

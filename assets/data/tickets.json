@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": "T001",
+    "asunto": "Problemas de conexión WiFi",
+    "descripcion": "No puedo conectarme a la red WiFi de la universidad.",
+    "categoria": "Redes",
+    "prioridad": "Alta",
+    "solicitante": "Carlos Mendoza",
+    "fechaCreacion": "2026-12-20",
+    "estado": "Abierto"
+  },
+  {
+    "id": "T002",
+    "asunto": "Error al ingresar al aula virtual",
+    "descripcion": "El sistema muestra un mensaje de error al iniciar sesión.",
+    "categoria": "Software",
+    "prioridad": "Alta",
+    "solicitante": "María López",
+    "fechaCreacion": "2026-12-21",
+    "estado": "En proceso"
+  },
+  {
+    "id": "T003",
+    "asunto": "Instalación de software",
+    "descripcion": "Necesito instalar un programa para realizar actividades académicas.",
+    "categoria": "Software",
+    "prioridad": "Media",
+    "solicitante": "José García",
+    "fechaCreacion": "2026-12-21",
+    "estado": "Abierto"
+  },
+  {
+    "id": "T004",
+    "asunto": "Problemas con impresora",
+    "descripcion": "La impresora del laboratorio no reconoce los documentos.",
+    "categoria": "Hardware",
+    "prioridad": "Media",
+    "solicitante": "Ana Torres",
+    "fechaCreacion": "2026-12-22",
+    "estado": "Cerrado"
+  },
+  {
+    "id": "T005",
+    "asunto": "Recuperación de archivos",
+    "descripcion": "Necesito recuperar archivos eliminados accidentalmente.",
+    "categoria": "Soporte técnico",
+    "prioridad": "Baja",
+    "solicitante": "Luis Zambrano",
+    "fechaCreacion": "2026-12-23",
+    "estado": "En proceso"
+  },
+  {
+    "id": "T006",
+    "asunto": "Equipo de laboratorio no enciende",
+    "descripcion": "Una computadora del laboratorio no inicia correctamente.",
+    "categoria": "Hardware",
+    "prioridad": "Alta",
+    "solicitante": "Pedro Ruiz",
+    "fechaCreacion": "2026-12-24",
+    "estado": "Abierto"
+  },
+  {
+    "id": "T007",
+    "asunto": "Problemas con correo institucional",
+    "descripcion": "No puedo enviar ni recibir correos institucionales.",
+    "categoria": "Redes",
+    "prioridad": "Media",
+    "solicitante": "Sofía Vera",
+    "fechaCreacion": "2026-12-25",
+    "estado": "Cerrado"
+  },
+  {
+    "id": "T008",
+    "asunto": "Solicitud de asistencia técnica",
+    "descripcion": "Necesito ayuda para configurar un equipo informático.",
+    "categoria": "Soporte técnico",
+    "prioridad": "Baja",
+    "solicitante": "Miguel Cedeño",
+    "fechaCreacion": "2026-12-26",
+    "estado": "Abierto"
+  }
+]
